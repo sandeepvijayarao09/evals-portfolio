@@ -2,6 +2,7 @@
 title: Label-free adaptation for intracortical BCI decoders on FALCON
 repo: https://github.com/sandeepvijayarao09/falcon-stability
 area: BCI decoding
+status: full
 question: Can label-free adaptation replace labelled recalibration of an intracortical brain-computer interface (BCI) decoder across days?
 headline: No: on pooled M1 (7 held-out days), per-day input normalisation lifts a frozen Wiener filter from R² −1.779 to +0.363, about a minute of labels adds +0.030 [+0.019, +0.042], and no explicit label-free alignment method beat its unaligned parent.
 ---

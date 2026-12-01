@@ -2,6 +2,7 @@
 title: spike-edge: spike detection under implant-like limits
 repo: https://github.com/sandeepvijayarao09/spike-edge
 area: BCI decoding
+status: full
 question: Does a tiny int8 classifier on a gated, integer-only front-end detect real spikes better than a tuned threshold, at implant-like compute and bandwidth?
 headline: On 20 real paired ground-truth cells with frozen models, gated int8 MLP-8 beat the tuned threshold on 16/20 cells (mean Δrecall +0.025 [+0.013, +0.038], p = 0.001), but against a per-electrode oracle threshold the gain shrinks to +0.008 [−0.001, +0.017].
 ---

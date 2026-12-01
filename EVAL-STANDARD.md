@@ -26,8 +26,23 @@ Every agent or AI system I build gets a study in `studies/` before I call it don
 | Code / review agent | catch rate on seeded bad changes, false-block rate on honest changes |
 | Classifier / scanner | precision and recall on a labelled corpus, including clean code |
 
+## Status levels
+
+- **Full**: checklist items 1–5 and 9 are met in the source repo.
+- **Partial**: real measurements exist, but some of 1–5 or 9 are missing; the study's eval plan says which.
+- **Planned**: nothing measured yet; the study holds the eval plan.
+
 ## For each new system
 
-1. Copy `templates/study.md` to `studies/<repo-name>.md`.
-2. Fill it from the system's own repo; numbers must match the repo exactly.
-3. Add or update the row in `COVERAGE.md` and the table in `README.md`.
+New public repos show up automatically: the weekly workflow regenerates `COVERAGE.md` and keeps one open issue listing every repo with no study.
+
+1. Copy `templates/study.md` to `studies/<repo-name>.md` and fill it from the system's own repo. Measured numbers must appear in that repo verbatim.
+2. Run the checks locally:
+   ```bash
+   python tools/verify_numbers.py   # every number in a study exists in its source repo
+   python tools/build_index.py      # regenerates the README table and COVERAGE.md
+   ```
+3. Push. CI runs both checks and fails if a number can't be found or the index is stale.
+4. When the eval plan is run, move its results into "Measured so far" in the source repo first, then here, and raise the status.
+
+Repos that aren't systems (profile, sites, fixtures) go in `tools/not-systems.txt` with a reason.

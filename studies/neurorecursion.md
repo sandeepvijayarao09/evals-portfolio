@@ -2,6 +2,7 @@
 title: NeuroRecursion
 repo: https://github.com/sandeepvijayarao09/neurorecursion
 area: BCI decoding
+status: partial
 question: Can label-free agents keep a frozen brain-computer interface (BCI) decoder usable from day to day without the user recalibrating it?
 headline: On FALCON H1 the agents beat the frozen decoder on 6 of 7 days (mean velocity R² -0.016 vs -0.062), but the paired gain of +0.047 (95% CI -0.073 to +0.125) is not statistically significant.
 ---

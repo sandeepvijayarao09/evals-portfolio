@@ -2,6 +2,7 @@
 title: DeviceControlSlm
 repo: https://github.com/sandeepvijayarao09/DeviceControlSlm
 area: On-device LMs
+status: full
 question: Does a ~4.1M-parameter from-scratch model beat a LoRA-fine-tuned Qwen2.5-0.5B at turning device-control requests into correct device actions, on familiar and on new phrasing?
 headline: On familiar phrasing the from-scratch model wins, 67.2% vs 51.6% (43 vs 33 of 64, McNemar p = 0.013), but on new phrasing it is a tie, 32.7% vs 36.4% (18 vs 20 of 55, p = 0.82).
 ---

@@ -2,6 +2,7 @@
 title: Closed-loop BPS harness
 repo: https://github.com/sandeepvijayarao09/closed-loop-bps
 area: BCI decoding
+status: full
 question: Does offline decoding accuracy predict closed-loop cursor control in a brain-computer interface (BCI) simulation?
 headline: Offline R² did not rank closed-loop bits per second (BPS): GRUs had the best R² (0.845–0.881) but scored 0.47–0.79 BPS, while a lag-augmented Kalman filter (R² 0.553) scored best at 3.07 BPS against a 9.24 BPS simulator ceiling.
 ---

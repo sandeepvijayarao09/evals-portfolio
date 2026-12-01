@@ -1,0 +1,8 @@
+# Repos that are not systems to evaluate (profile, sites, demo fixtures, policies).
+# One repo name per line; text after # is the reason.
+sandeepvijayarao09            # profile README
+sandeepvijayarao09.github.io  # personal website
+evals-portfolio               # this repo
+daykit-privacy                # privacy policy page
+receipts-demo-store           # fixture repo that Receipts is tested against
+anu-gemma-hackathon           # hackathon snapshot of Anu, covered by studies/anu.md

@@ -2,6 +2,7 @@
 title: Dual LLM System: cascade router ablation
 repo: https://github.com/sandeepvijayarao09/dual-llm-system
 area: Routing
+status: full
 question: Does a cascade router that picks a small or large model per query beat a one-line word-count rule, and where does its gain come from?
 headline: The full cascade routes 95.8% of 1,000 labelled queries correctly (95% CI 94.6–97.0) against 89.7% for a one-line word-count rule, but the ML router's own gain traces to query length, a quirk of the benchmark labels, and these are routing accuracies, not answer quality.
 ---

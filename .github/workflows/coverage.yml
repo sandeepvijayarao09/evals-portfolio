@@ -1,0 +1,42 @@
+name: Coverage
+on:
+  schedule:
+    - cron: "0 14 * * 1"   # Mondays 14:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate README table and COVERAGE.md
+        run: python tools/build_index.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Refresh coverage"
+            git push
+          fi
+      - name: Keep one issue listing repos with no study
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          missing=$(python tools/build_index.py --uncovered-only)
+          title="Systems without an evaluation study"
+          num=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ -z "$missing" ]; then
+            [ -n "$num" ] && gh issue close "$num" --comment "Every system now has a study."
+            exit 0
+          fi
+          body=$(printf 'These public repos have no study in `studies/` and are not listed in `tools/not-systems.txt`.\n\n%s\n\nAdd a study from `templates/study.md` (see EVAL-STANDARD.md).' "$(echo "$missing" | sed 's/^/- [ ] /')")
+          if [ -n "$num" ]; then gh issue edit "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi

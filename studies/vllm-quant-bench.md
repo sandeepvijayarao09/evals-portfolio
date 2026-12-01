@@ -2,6 +2,7 @@
 title: vllm-quant-bench: what quantization buys and costs in vLLM
 repo: https://github.com/sandeepvijayarao09/vllm-quant-bench
 area: Inference efficiency
+status: full
 question: How much faster does each weight quantization format make Qwen2.5-1.5B-Instruct in vLLM, at which batch sizes, and what does it cost in GSM8K accuracy?
 headline: MLX INT4 is 2.66x faster than BF16 at batch 1 but loses 5.2 GSM8K points (p < 0.001); at batch 64 every quantized format is 19-33% slower than BF16, and both INT8 formats stay within noise on accuracy.
 ---

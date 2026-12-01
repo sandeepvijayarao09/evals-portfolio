@@ -2,6 +2,7 @@
 title: RAG From Scratch
 repo: https://github.com/sandeepvijayarao09/rag-from-scratch
 area: Retrieval
+status: full
 question: Which commonly recommended RAG techniques measurably improve retrieval on a labelled benchmark, once each is tested with paired statistics?
 headline: A strong reranker (Qwen3-Reranker-4B) significantly improved nDCG@10 by +0.044 on dense retrieval and +0.110 on BM25, while LLM query rewriting significantly lowered it.
 ---

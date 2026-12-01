@@ -2,6 +2,7 @@
 title: Receipts, verifying AI-written pull requests
 repo: https://github.com/sandeepvijayarao09/receipts
 area: Code review agents
+status: partial
 question: Can an independent verifier catch AI-written pull requests that fake "tests pass" without blocking honest ones?
 headline: With no model calls (static and mutation checks only), Receipts caught 7 of 12 bad PRs and blocked 0 of 6 honest PRs; the full run with blind tests is still pending.
 ---

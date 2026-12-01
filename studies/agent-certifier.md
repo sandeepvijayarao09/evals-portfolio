@@ -2,6 +2,7 @@
 title: Agent Certifier
 repo: https://github.com/sandeepvijayarao09/Agent-Certifier
 area: Agent safety
+status: partial
 question: How much can a purely static scanner tell you about the security and quality of AI agent code, and how is that scanner itself tested?
 headline: The scanner runs 60 checks across six categories and is covered by 25 backend tests in CI, but it reports no measured precision or recall.
 ---
