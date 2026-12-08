@@ -4,7 +4,7 @@
 
 Every system I've built and where its evaluation stands, measured against [EVAL-STANDARD.md](EVAL-STANDARD.md).
 
-**22 systems with a study:** 7 full, 12 partial, 3 planned. **0 repos with no study yet.**
+**22 systems with a study:** 7 full, 12 partial, 3 planned. **3 repos with no study yet.**
 
 - **Full**: held-out evaluation with a baseline and uncertainty, reported in the source repo.
 - **Partial**: real measurements exist, but items on the checklist are missing; the study lists them.
@@ -37,4 +37,10 @@ Every system I've built and where its evaluation stands, measured against [EVAL-
 
 ## Repos with no study yet
 
-None.
+New systems land here automatically. Add a study from `templates/study.md`, or list the repo in `tools/not-systems.txt` if it is not a system.
+
+| Repo | Description |
+|---|---|
+| [cs6120-provenance](https://github.com/sandeepvijayarao09/cs6120-provenance) | Knowledge-graph RAG over my ML notes, with cited answers from a self-served Gemma 4 12B. CS 6120 final project. |
+| [corebot](https://github.com/sandeepvijayarao09/corebot) | A personal AI companion that runs on your own computer: local history, facts and meeting notes, with replies from Claude through your own login. |
+| [TaxiApp](https://github.com/sandeepvijayarao09/TaxiApp) | Ride-hailing app and its dispatch server, both in Swift. SwiftUI client with real MapKit routing; Vapor server with a ride state machine that makes illegal transitions unexpressible. |
