@@ -4,7 +4,7 @@
 
 Every system I've built and where its evaluation stands, measured against [EVAL-STANDARD.md](EVAL-STANDARD.md).
 
-**22 systems with a study:** 7 full, 12 partial, 3 planned. **3 repos with no study yet.**
+**22 systems with a study:** 7 full, 12 partial, 3 planned. **15 repos with no study yet.**
 
 - **Full**: held-out evaluation with a baseline and uncertainty, reported in the source repo.
 - **Partial**: real measurements exist, but items on the checklist are missing; the study lists them.
@@ -41,6 +41,18 @@ New systems land here automatically. Add a study from `templates/study.md`, or l
 
 | Repo | Description |
 |---|---|
-| [cs6120-provenance](https://github.com/sandeepvijayarao09/cs6120-provenance) | Knowledge-graph RAG over my ML notes, with cited answers from a self-served Gemma 4 12B. CS 6120 final project. |
+| [browser-computer-use-env](https://github.com/sandeepvijayarao09/browser-computer-use-env) | Gymnasium computer-use RL environment over a sandboxed headless browser, with a validator (solvability, determinism, reward-hacking probes) and agent baselines |
 | [corebot](https://github.com/sandeepvijayarao09/corebot) | A personal AI companion that runs on your own computer: local history, facts and meeting notes, with replies from Claude through your own login. |
 | [TaxiApp](https://github.com/sandeepvijayarao09/TaxiApp) | Ride-hailing app and its dispatch server, both in Swift. SwiftUI client with real MapKit routing; Vapor server with a ride state machine that makes illegal transitions unexpressible. |
+| [contract-clause-review-audit](https://github.com/sandeepvijayarao09/contract-clause-review-audit) | LLM contract clause review: verified citations, calibrated confidence labels, refusal guardrails, hash-chained audit log, CUAD eval (P 0.85 / R 0.95 holdout) |
+| [long-task-agent-eval](https://github.com/sandeepvijayarao09/long-task-agent-eval) | Rubric-graded eval for long multi-step agent tasks: judge vs executable labels, risk-based step sampler, cached replay |
+| [attention-variants-bench](https://github.com/sandeepvijayarao09/attention-variants-bench) | MHA vs GQA vs sliding-window attention at matched compute on a reproducible Wikipedia ETL, chunked SWA kernel, D3 token-attention visualizer |
+| [coding-agent-eval-harness](https://github.com/sandeepvijayarao09/coding-agent-eval-harness) | Sandboxed eval harness for coding agents: parallel runs, hidden-test grading in cellblock, bootstrap CIs, replayable model calls, CI regression gate, TypeScript dashboard |
+| [protein-lm-distributed-finetune](https://github.com/sandeepvijayarao09/protein-lm-distributed-finetune) | ESM-2 fine-tuning on TAPE stability with PyTorch DDP: scaling table, size x objective ablations with bootstrap CIs, shortcut-aware eval |
+| [screenshot-ui-grounding](https://github.com/sandeepvijayarao09/screenshot-ui-grounding) | Synthetic screenshot UI-grounding benchmark with a leak-free layout split + LoRA fine-tune of SmolVLM-256M on MPS, with bootstrap CIs |
+| [sequence-feature-explorer](https://github.com/sandeepvijayarao09/sequence-feature-explorer) | CLI for GC content, GC skew, codon usage (RSCU, ENC) and ORF reports on FASTA/GenBank genomes, with a 5-genome bacterial analysis |
+| [fde-pilot-playbook](https://github.com/sandeepvijayarao09/fde-pilot-playbook) | Pilot-to-production kit for an LLM intake-triage workflow: FastAPI + React review UI, offline eval (rules vs TF-IDF vs Claude), server-timed before/after study, deployment playbook |
+| [multi-gpu-training-scaling](https://github.com/sandeepvijayarao09/multi-gpu-training-scaling) | Small GPT trained with PyTorch DDP/FSDP2 + torchrun: scaling table, profiler-driven throughput fix, sharded DCP checkpoints, killed/hung-worker recovery with identical loss curves (CPU/Gloo-measured) |
+| [finetune-run-compare](https://github.com/sandeepvijayarao09/finetune-run-compare) | Compare eval results from two finetuning runs: metric deltas with bootstrap CIs, hidden per-category regressions, per-example output diffs. TypeScript, React, Express, SQLite. |
+| [eval-orchestrator](https://github.com/sandeepvijayarao09/eval-orchestrator) | Multi-tenant eval orchestrator on the Courier job queue: quotas + fair share, resumable runs, input-hash result cache, paired regression alerts, TypeScript dashboard, design doc + ADRs. 0/6,000 tasks lost under injected failures. |
+| [cs6120-provenance](https://github.com/sandeepvijayarao09/cs6120-provenance) | Knowledge-graph RAG over my ML notes, with cited answers from a self-served Gemma 4 12B. CS 6120 final project. |
