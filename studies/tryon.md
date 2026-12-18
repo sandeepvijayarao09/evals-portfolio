@@ -15,9 +15,9 @@ headline: No measured evaluation yet; plan below.
 
 - The README states 37 unit tests (fit math, 3D body builder, recommender, shop matcher, and others), run with `bun run test`. See the [README](https://github.com/sandeepvijayarao09/Tryon-AiStudio/blob/main/README.md).
 - The test files by area (names read from the repo, no tests were run for this study):
-  - [fitMath.test.ts](https://github.com/sandeepvijayarao09/Tryon-AiStudio/blob/main/src/utils/fitMath.test.ts): ellipse girth, scaling from height, front/back width mismatch flag, arms in silhouette, side-photo depth, typed overrides, ease classification, fit analysis.
-  - [photoTo3DBuilder.test.ts](https://github.com/sandeepvijayarao09/Tryon-AiStudio/blob/main/src/utils/photoTo3DBuilder.test.ts): body cross-sections, turntable frame mapping, backdrop removal, camera lock.
-  - [recommendationEngine.test.ts](https://github.com/sandeepvijayarao09/Tryon-AiStudio/blob/main/src/utils/recommendationEngine.test.ts), [wardrobeStyler.test.ts](https://github.com/sandeepvijayarao09/Tryon-AiStudio/blob/main/src/utils/wardrobeStyler.test.ts), [shoppingMatcher.test.ts](https://github.com/sandeepvijayarao09/Tryon-AiStudio/blob/main/src/utils/shoppingMatcher.test.ts), [productLinkFetcher.test.ts](https://github.com/sandeepvijayarao09/Tryon-AiStudio/blob/main/src/utils/productLinkFetcher.test.ts), [bodyProfileStore.test.ts](https://github.com/sandeepvijayarao09/Tryon-AiStudio/blob/main/src/utils/bodyProfileStore.test.ts), [closetHumanKinematics.test.ts](https://github.com/sandeepvijayarao09/Tryon-AiStudio/blob/main/src/utils/closetHumanKinematics.test.ts).
+  - fitMath.test.ts (private source): ellipse girth, scaling from height, front/back width mismatch flag, arms in silhouette, side-photo depth, typed overrides, ease classification, fit analysis.
+  - photoTo3DBuilder.test.ts (private source): body cross-sections, turntable frame mapping, backdrop removal, camera lock.
+  - recommendationEngine.test.ts (private source), wardrobeStyler.test.ts (private source), shoppingMatcher.test.ts (private source), productLinkFetcher.test.ts (private source), bodyProfileStore.test.ts (private source), closetHumanKinematics.test.ts (private source).
 - These tests check that the code does what it was written to do. They do not compare any output with a real body or a real garment fit.
 - No measurement-error, size-agreement, latency, cost or robustness result appears in any markdown, JSON, CSV or text file in the repo.
 

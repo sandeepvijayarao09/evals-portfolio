@@ -1,0 +1,23 @@
+# Repos whose source code is private. The public repo of the same name holds docs only;
+# the code lives in <name>-src. verify_numbers.py also reads <name>-src when the token can.
+Agent-Certifier
+Android_ANU
+anu-gemma-hackathon
+Anu-iOS
+auren
+Autodoc
+autofill-pro
+cellblock
+corebot
+courier-queue
+DeviceControlSlm
+dual-llm-system
+eval-orchestrator
+meeting-bot
+notova-android
+notova-ios
+Omni-Axon
+omniq
+receipts
+TaxiApp
+Tryon-AiStudio

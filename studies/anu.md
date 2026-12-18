@@ -19,7 +19,7 @@ All eval data in both repos is hand-written or made up, per the repos' own READM
 
 | Item | Result | Source |
 |---|---|---|
-| Task classifier (casual / math / web / code / writing / QA) | 91.7%, 55 of 60 cases | [README](https://github.com/sandeepvijayarao09/Anu-iOS/blob/main/README.md), [ClassifierEvalTests.swift](https://github.com/sandeepvijayarao09/Anu-iOS/blob/main/Tests/AnuTests/ClassifierEvalTests.swift) |
+| Task classifier (casual / math / web / code / writing / QA) | 91.7%, 55 of 60 cases | [README](https://github.com/sandeepvijayarao09/Anu-iOS/blob/main/README.md), ClassifierEvalTests.swift (private source) |
 | Unit tests | 317 run green in CI, plus 4 real-model tests skipped without a model | [README](https://github.com/sandeepvijayarao09/Anu-iOS/blob/main/README.md) |
 | UI tests | 17 XCUITests, run locally only | [README](https://github.com/sandeepvijayarao09/Anu-iOS/blob/main/README.md) |
 

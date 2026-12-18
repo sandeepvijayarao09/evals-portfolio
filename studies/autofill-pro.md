@@ -13,7 +13,7 @@ headline: The test suite has 1300 field-matching cases, with patterns tested aga
 
 ## Measured so far
 
-All numbers below are quoted from the repo's [README](https://github.com/sandeepvijayarao09/autofill-pro/blob/main/README.md). The test code is in [test.js](https://github.com/sandeepvijayarao09/autofill-pro/blob/main/test.js) and the field rules are in [patterns.js](https://github.com/sandeepvijayarao09/autofill-pro/blob/main/patterns.js).
+All numbers below are quoted from the repo's [README](https://github.com/sandeepvijayarao09/autofill-pro/blob/main/README.md). The test code is in test.js (private source) and the field rules are in patterns.js (private source).
 
 | What | Measured value | Source |
 |---|---|---|
@@ -23,7 +23,7 @@ All numbers below are quoted from the repo's [README](https://github.com/sandeep
 | Stress-test page | 565 form controls: label variations for every field, platform-style layouts, frameworks and false-positive traps | README, `test_form.html` |
 | Demo form | 14-field application form filled in one click, from a fictional profile | README screenshot caption |
 
-Other test files exist: [pdf.test.mjs](https://github.com/sandeepvijayarao09/autofill-pro/blob/main/test/pdf.test.mjs), [redact.test.js](https://github.com/sandeepvijayarao09/autofill-pro/blob/main/test/redact.test.js) and [resume-import.test.js](https://github.com/sandeepvijayarao09/autofill-pro/blob/main/test/resume-import.test.js). A CI workflow is at [ci.yml](https://github.com/sandeepvijayarao09/autofill-pro/blob/main/.github/workflows/ci.yml).
+Other test files exist: pdf.test.mjs (private source), redact.test.js (private source) and resume-import.test.js (private source). A CI workflow is at ci.yml (private source).
 
 No results file, benchmark or findings document was found in the repo.
 

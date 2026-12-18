@@ -17,8 +17,8 @@ The repo contains no routing-accuracy, task-success, cost or latency results. Th
 
 What the repo does check, none of which is a model-quality measurement:
 
-- **Unit tests with Gemini faked.** The README says the Vitest suite in `tests/` makes no network calls. [`tests/classification.test.ts`](https://github.com/sandeepvijayarao09/Omni-Axon/blob/main/tests/classification.test.ts) checks that `parseClassification` falls back to chat on invalid JSON, treats an unknown intent as chat, accepts a workflow only if its ID exists, and strips unimplemented tools from dynamic agents. This tests the parsing code, not whether Gemini picks the right route.
-- **CI key-leak check.** [`ci.yml`](https://github.com/sandeepvijayarao09/Omni-Axon/blob/main/.github/workflows/ci.yml) runs type-check, tests and build. It then builds with a sentinel key and fails if the key appears in `dist/`. This is a security check, not an eval.
+- **Unit tests with Gemini faked.** The README says the Vitest suite in `tests/` makes no network calls. `tests/classification.test.ts` (private source) checks that `parseClassification` falls back to chat on invalid JSON, treats an unknown intent as chat, accepts a workflow only if its ID exists, and strips unimplemented tools from dynamic agents. This tests the parsing code, not whether Gemini picks the right route.
+- **CI key-leak check.** `ci.yml` (private source) runs type-check, tests and build. It then builds with a sentinel key and fails if the key appears in `dist/`. This is a security check, not an eval.
 - **Stated limits (README).** Agents always receive the last six chat messages as context. The Drive tool lists the five most recent files and does not read their contents. Attachments are passed by file name only.
 
 No pass rate, accuracy, latency or cost figure is stated anywhere in the repo, so none is reported here.

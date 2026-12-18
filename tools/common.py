@@ -47,6 +47,12 @@ def studies():
     return out
 
 
+def private_source():
+    """Repos whose code lives in a private <name>-src repo (tools/private-source.txt)."""
+    path = os.path.join(ROOT, "tools", "private-source.txt")
+    return {l.strip() for l in open(path) if l.strip() and not l.startswith("#")}
+
+
 def owned_repos():
     """Public, non-fork, non-archived repos of OWNER."""
     repos, page = [], 1

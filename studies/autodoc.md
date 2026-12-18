@@ -24,7 +24,7 @@ These are the only numeric claims in the repo. All are taken from the [README](h
 | Log storage | "well under 1 MB" for a full 8-hour day (pixels off by default) | A stated figure; no measurement protocol given. |
 | Screenshot compression | encrypted HEIC "~7x smaller than PNG" | Applies only when "Keep screenshot pixels" is on. |
 
-Design behaviour documented in the repo (not measurements): the tests for the `ProjectResolver` scoring logic live in [Tests/ProjectResolverTests.swift](https://github.com/sandeepvijayarao09/Autodoc/blob/main/Tests/ProjectResolverTests.swift), and the privacy claims are described in [PRIVACY.md](https://github.com/sandeepvijayarao09/Autodoc/blob/main/PRIVACY.md) and [SECURITY.md](https://github.com/sandeepvijayarao09/Autodoc/blob/main/SECURITY.md). SECURITY.md notes the "nothing leaves your Mac" claim stops holding if `ollamaHost` is pointed at a remote server.
+Design behaviour documented in the repo (not measurements): the tests for the `ProjectResolver` scoring logic live in Tests/ProjectResolverTests.swift (private source), and the privacy claims are described in [PRIVACY.md](https://github.com/sandeepvijayarao09/Autodoc/blob/main/PRIVACY.md) and [SECURITY.md](https://github.com/sandeepvijayarao09/Autodoc/blob/main/SECURITY.md). SECURITY.md notes the "nothing leaves your Mac" claim stops holding if `ollamaHost` is pointed at a remote server.
 
 ## Eval plan
 

@@ -13,7 +13,7 @@ headline: 26 automatic playbook decisions: 6 kept at +38 pts average gain, 12 un
 
 ## Measured so far
 
-All numbers below appear in [docs/RESULTS.md](https://github.com/sandeepvijayarao09/omniq/blob/main/docs/RESULTS.md) (generated 2026-10-11 from the author's live Atlas database during the hackathon). The repo says this data is not committed, so the file cannot be regenerated from the repo alone.
+All numbers below appear in docs/RESULTS.md (private source) (generated 2026-10-11 from the author's live Atlas database during the hackathon). The repo says this data is not committed, so the file cannot be regenerated from the repo alone.
 
 **Self-improvement decisions**
 - Automatic decisions about playbooks: 26.
@@ -45,9 +45,9 @@ All numbers below appear in [docs/RESULTS.md](https://github.com/sandeepvijayara
 - 84 graded test cases in total; 83 events stored in Raindrop.
 
 **End-to-end suite**
-- [`scripts/e2e_live.py`](https://github.com/sandeepvijayarao09/omniq/blob/main/scripts/e2e_live.py) is recorded by the author as passing 29/29 checks against the hackathon deployment. The [README](https://github.com/sandeepvijayarao09/omniq/blob/main/README.md) states that no run log is committed, and that the 29/29 line in RESULTS.md is a fixed string in `scripts/results.py`, not a measured output.
+- `scripts/e2e_live.py` (private source) is recorded by the author as passing 29/29 checks against the hackathon deployment. The [README](https://github.com/sandeepvijayarao09/omniq/blob/main/README.md) states that no run log is committed, and that the 29/29 line in RESULTS.md is a fixed string in `scripts/results.py`, not a measured output.
 
-Eval inputs in the repo: [data/evals.yaml](https://github.com/sandeepvijayarao09/omniq/blob/main/data/evals.yaml) (train and holdout splits), [data/agent_evals.yaml](https://github.com/sandeepvijayarao09/omniq/blob/main/data/agent_evals.yaml) and [tests/test_core.py](https://github.com/sandeepvijayarao09/omniq/blob/main/tests/test_core.py).
+Eval inputs in the repo: data/evals.yaml (private source) (train and holdout splits), data/agent_evals.yaml (private source) and tests/test_core.py (private source).
 
 ## Eval plan
 

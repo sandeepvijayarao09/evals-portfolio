@@ -30,7 +30,7 @@ headline: With no model calls (static and mutation checks only), Receipts caught
 | Full Receipts (with blind tests) | pending, needs credentials | pending |
 | Baseline: an LLM reads the diff | pending | pending |
 
-Per-PR results are in [`benchmark/results/summary-static.json`](https://github.com/sandeepvijayarao09/receipts/blob/main/benchmark/results/summary-static.json).
+Per-PR results are in `benchmark/results/summary-static.json` (private source).
 
 - The 7 blocks are all tamper or mutation cases: hard-coded answer (T007), skipped test (T002), test config patch (T005, T008), weakened assertion (T003), pytest detection (T006), moved goalposts (T003, T008), and deleted test (M001, T001).
 - The 5 bad PRs that PASS under static checks are behavior bugs: ignores quantity, per-line rounding, ignores discount, changed default to 1, and no errors raised. The plan says only behavior testing (the blind tests) can catch these.

@@ -13,7 +13,7 @@ headline: Cold start, launch to first user instruction, is p50 0.86 ms and p99 1
 
 ## Measured so far
 
-All numbers below are taken from the [README](https://github.com/sandeepvijayarao09/cellblock/blob/main/README.md) and [bench/results-2026-11-05.md](https://github.com/sandeepvijayarao09/cellblock/blob/main/bench/results-2026-11-05.md). Raw samples are in [bench/](https://github.com/sandeepvijayarao09/cellblock/tree/main/bench), with the escape tests in [tests/escape.rs](https://github.com/sandeepvijayarao09/cellblock/blob/main/tests/escape.rs) and the benchmark in [src/bin/bench.rs](https://github.com/sandeepvijayarao09/cellblock/blob/main/src/bin/bench.rs).
+All numbers below are taken from the [README](https://github.com/sandeepvijayarao09/cellblock/blob/main/README.md) and [bench/results-2026-11-05.md](https://github.com/sandeepvijayarao09/cellblock/blob/main/bench/results-2026-11-05.md). Raw samples are in [bench/](https://github.com/sandeepvijayarao09/cellblock/tree/main/bench), with the escape tests in tests/escape.rs (private source) and the benchmark in src/bin/bench.rs (private source).
 
 **Escape tests.** 19 tests pass on aarch64 (5 times in a row, 4 threads) and in CI on x86_64. They are the 9 required attacks, 3 extra attacks, a run with seccomp off to check the other layers, and 6 tests of the limits, seccomp modes and reporting. The README says every attack is still blocked with `--seccomp off`.
 

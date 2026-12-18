@@ -13,7 +13,7 @@ headline: Write-ahead log with fsync every 256 records reached 26.7-28.1 K jobs/
 
 ## Measured so far
 
-All numbers below come from the repo README. The repo has no separate results or benchmark report file. Benchmark code is in [Bench.java](https://github.com/sandeepvijayarao09/courier-queue/blob/main/src/main/java/io/github/sandeepvijayarao09/courier/Bench.java).
+All numbers below come from the repo README. The repo has no separate results or benchmark report file. Benchmark code is in Bench.java (private source).
 
 **Throughput** (`gradle bench`, 4 producer threads, 8 workers, timed until every job is acked; Apple M5 Pro laptop, 15 cores, JDK 21, internal SSD; "taken from three runs"):
 
@@ -32,8 +32,8 @@ All numbers below come from the repo README. The repo has no separate results or
 
 **Correctness tests** (counts as stated in the README):
 - 39 JUnit 5 tests on the core, 16 on `courier-kafka` (no broker needed), plus 2 integration tests against Kafka.
-- [ConcurrencyStressTest](https://github.com/sandeepvijayarao09/courier-queue/blob/main/src/test/java/io/github/sandeepvijayarao09/courier/ConcurrencyStressTest.java): 4 producers and 8 consumers move 20,000 jobs, consumers randomly nack or drop leases, and the test asserts every job is acked exactly once.
-- [RecoveryTest](https://github.com/sandeepvijayarao09/courier-queue/blob/main/src/test/java/io/github/sandeepvijayarao09/courier/RecoveryTest.java): crash and replay, torn-tail truncation, CRC corruption, compaction, payloads over 64 KB.
+- ConcurrencyStressTest (private source): 4 producers and 8 consumers move 20,000 jobs, consumers randomly nack or drop leases, and the test asserts every job is acked exactly once.
+- RecoveryTest (private source): crash and replay, torn-tail truncation, CRC corruption, compaction, payloads over 64 KB.
 - `MinHeapTest` compares the heap against `PriorityQueue` over 100,000 random operations.
 
 ## Eval plan

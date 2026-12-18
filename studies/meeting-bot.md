@@ -21,8 +21,8 @@ All numbers below are quoted from the repo's [README](https://github.com/sandeep
 
 Measurement code that exists but has no published output:
 
-- [scripts/accuracy_bench.py](https://github.com/sandeepvijayarao09/meeting-bot/blob/main/scripts/accuracy_bench.py) computes word error rate on 5 reference sentences spoken by macOS `say`. It prints a result but the repo does not record one.
-- [scripts/perf_bench.py](https://github.com/sandeepvijayarao09/meeting-bot/blob/main/scripts/perf_bench.py) times warm transcription (real-time factor) and one summary call. No output is recorded.
+- scripts/accuracy_bench.py (private source) computes word error rate on 5 reference sentences spoken by macOS `say`. It prints a result but the repo does not record one.
+- scripts/perf_bench.py (private source) times warm transcription (real-time factor) and one summary call. No output is recorded.
 
 Not found in the repo: any evaluation file, results JSON, diarization error rate, memory figure, named Mac model, or summary-quality comparison.
 

@@ -18,7 +18,7 @@ headline: The scanner runs 60 checks across six categories and is covered by 25 
 - Tiers: PLATINUM (90+), GOLD (80+), SILVER (70+), BRONZE (60+), NOT_CERTIFIED (below 60).
 - Each check maps to controls in 8 frameworks, including OWASP Agentic Top 10 (2026), OWASP LLM Top 10 (2025), CWE, GDPR, ISO/IEC 42001 and NIST AI RMF.
 - A separate agentic governance lane flags agent-specific risks (shell-out tools, wildcard scopes, unguarded delegation, non-TLS endpoints). It is advisory and does not change the weighted score.
-- Evaluation inputs: four sample files in [`examples/`](https://github.com/sandeepvijayarao09/Agent-Certifier/tree/main/examples).
+- Evaluation inputs: four sample files in `examples/` (private source).
 
 ## Results
 The README reports results from a local run on the four sample files:
@@ -40,7 +40,7 @@ The README reports results from a local run on the four sample files:
 - CI on GitHub Actions runs pytest plus the frontend typecheck and production build on every push to `main` and on pull requests.
 - Analyzers run in separate processes that are hard-killed on timeout, so a bad input cannot hang a scan.
 - Upload validation, size limits and per-client rate limits are in place.
-- The per-check mapping to framework controls is in one file, [`standards.py`](https://github.com/sandeepvijayarao09/Agent-Certifier/blob/main/backend/app/services/analyzer/standards.py), so it can be reviewed. A control's status is the most severe result among the checks mapped to it.
+- The per-check mapping to framework controls is in one file, `standards.py` (private source), so it can be reviewed. A control's status is the most severe result among the checks mapped to it.
 - The README states its own limits: pattern matching, not program analysis, with false positives and false negatives expected.
 
 ## Limits
